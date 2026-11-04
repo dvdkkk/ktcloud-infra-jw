@@ -41,7 +41,7 @@ const Reveal: React.FC<RevealProps> = ({ children, className = "", delay = 0 }) 
 
 export const InstructorSection: React.FC = () => {
   const [imgError, setImgError] = useState(false);
-  const instructorImgUrl = "https://postfiles.pstatic.net/MjAyNjA4MzFfMjkz/MDAxNzg4MTU4NzAyODMy.uuKSWnLxzvOpNYc-6DfkxXRsO-EJGfofA6ERMK9wT40g.7ZqqSk9S3whxaXd1YZnlzg6RzT_qHbkgdfFrNgxcoV8g.PNG/ljh_teacher.png?type=w966";
+  const instructorImgUrl = "https://postfiles.pstatic.net/MjAyNjExMDRfMjY5/MDAxNzkzNzc5Mjc2OTQ3.MuwfYeZHqUVquWbTvZbKnDiYzBZ-mBkpj6Dqpqg7bzog.hZ-Jv7Zq0kX_3f2zNsrOP4BTzWOwr2_7rikik4uuStsg.PNG/kbt_teacher1.png?type=w966";
 
   return (
     <section className="py-24 bg-zinc-950 relative overflow-hidden border-t border-zinc-900">
@@ -60,11 +60,11 @@ export const InstructorSection: React.FC = () => {
         </Reveal>
 
         <div className="max-w-5xl mx-auto bg-zinc-900/50 border border-zinc-800 rounded-3xl p-8 md:p-12 shadow-2xl">
-          <div className="text-center mb-12">
+          <div className="text-center mb-8">
             {!imgError ? (
               <img 
                 src={instructorImgUrl} 
-                alt="이정호 강사" 
+                alt="김범택 강사" 
                 className="w-36 h-36 rounded-full mx-auto mb-4 object-cover border-2 border-red-600/50 shadow-xl" 
                 referrerPolicy="no-referrer"
                 onError={() => setImgError(true)}
@@ -74,16 +74,55 @@ export const InstructorSection: React.FC = () => {
                 <GraduationCap size={54} className="text-red-500" />
               </div>
             )}
-            <h3 className="text-2xl font-black text-white">이정호 <span className="text-red-500 text-lg font-bold">강사</span></h3>
-            <p className="text-zinc-300 font-medium text-sm mt-1">클라우드분야 / 프로그램 개발 강의 연구원</p>
+            <h3 className="text-2xl font-black text-white">김범택 <span className="text-red-500 text-lg font-bold">| 강사</span></h3>
+            <p className="text-zinc-300 font-medium text-sm mt-1">클라우드 구축 및 컨설팅 전문가</p>
           </div>
           
-          <div className="flex flex-wrap justify-center gap-3 mb-12">
+          <div className="flex flex-wrap justify-center gap-3 mb-10">
             {['클라우드 엔지니어링', '보안', '가상화', '인공지능'].map(skill => (
               <span key={skill} className="bg-zinc-800/80 border border-zinc-700/50 text-zinc-200 px-4 py-1.5 rounded-full text-sm font-medium">
                 {skill}
               </span>
             ))}
+          </div>
+
+          {/* 수강 인원 및 만족도 안내 카드 */}
+          <div className="bg-zinc-950/80 p-6 rounded-2xl border border-zinc-800 mb-8 max-w-2xl mx-auto text-center space-y-2">
+            <p className="text-zinc-200 text-sm md:text-base font-semibold">
+              총 수강 인원은 <span className="text-red-500 font-bold">26명</span>이며, 평균만족도는 <span className="text-red-500 font-bold">4.9점</span>입니다.
+            </p>
+            <p className="text-zinc-300 text-sm md:text-base font-semibold">
+              총 평가인원은 <span className="text-red-500 font-bold">23명</span>이며 평가참여율은 <span className="text-red-500 font-bold">88.5%</span>입니다.
+            </p>
+          </div>
+
+          {/* 만족도 평가 테이블 */}
+          <div className="overflow-x-auto mb-12 relative rounded-2xl border border-zinc-800 bg-zinc-950/60 p-4">
+            <div className="md:hidden text-center text-zinc-500 text-xs mb-2 animate-pulse">← 좌우로 스크롤하여 확인하세요 →</div>
+            <table className="w-full text-center text-zinc-200 text-sm border-collapse min-w-[620px]">
+              <thead>
+                <tr className="border-b border-zinc-800 text-zinc-400 font-bold text-xs md:text-sm">
+                  <th className="py-3 px-2">전반적 만족도</th>
+                  <th className="py-3 px-2">훈련내용</th>
+                  <th className="py-3 px-2">훈련교사</th>
+                  <th className="py-3 px-2">훈련방법</th>
+                  <th className="py-3 px-2">시설장비</th>
+                  <th className="py-3 px-2">행정서비스</th>
+                  <th className="py-3 px-2">취업지원</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="text-base font-black text-red-500">
+                  <td className="py-3 px-2">4.9</td>
+                  <td className="py-3 px-2">4.9</td>
+                  <td className="py-3 px-2">5.0</td>
+                  <td className="py-3 px-2">4.8</td>
+                  <td className="py-3 px-2">4.6</td>
+                  <td className="py-3 px-2">4.9</td>
+                  <td className="py-3 px-2">4.7</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 border-t border-zinc-800 pt-10">
@@ -95,50 +134,22 @@ export const InstructorSection: React.FC = () => {
               </div>
               <div className="space-y-4">
                 <div>
-                  <p className="text-red-500 font-bold text-xs uppercase tracking-wider mb-1">현재 (現)</p>
+                  <p className="text-red-500 font-bold text-xs uppercase tracking-wider mb-1.5">현재</p>
                   <ul className="text-zinc-300 text-sm space-y-1">
-                    <li>· 클라우드분야 / 프로그램 개발 강의 연구원</li>
+                    <li>· (現) kt Cloud 클라우드 인프라 전임강의</li>
+                    <li>· (現) 클라우드분야 컨설팅 및 구축강의 프리랜서</li>
                   </ul>
                 </div>
                 <div>
-                  <p className="text-zinc-400 font-bold text-xs uppercase tracking-wider mb-1">이전 (前)</p>
+                  <p className="text-zinc-400 font-bold text-xs uppercase tracking-wider mb-1.5">이전</p>
                   <ul className="text-zinc-400 text-sm space-y-1.5">
-                    <li>· (前) 혜민디자인 개발팀장</li>
-                    <li>· (前) 한국정보화진흥원 전문심사위원</li>
-                    <li>· (前) 에이치비아이 연구소 개발 및 클라우드</li>
+                    <li>· (前) kt Cloud 클라우드 인프라 전임강의 (1회차,4회차)</li>
+                    <li>· (前) 하니웰 코리아 네트워크 보안 구축 및 운영</li>
+                    <li>· (前) 시스코코리아 무선라우터 개발 및 최적화</li>
+                    <li>· (前) 글로벌널리지 네트워크㈜ 네트워크, 서버, 가상화</li>
                   </ul>
                 </div>
               </div>
-            </div>
-
-            {/* 강의 경력 */}
-            <div className="bg-zinc-900/60 p-6 rounded-2xl border border-zinc-800/80">
-              <div className="flex items-center gap-2 mb-4 text-white">
-                <Award size={20} className="text-red-500" />
-                <h4 className="text-lg font-bold">강의 경력</h4>
-              </div>
-              <ul className="text-zinc-300 text-sm space-y-2">
-                <li className="flex items-start gap-2">
-                  <span className="text-red-500 font-bold">·</span>
-                  <span>(現) 클라우드 개발자 강의</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-red-500 font-bold">·</span>
-                  <span>자바를 활용한 클라우드 현업 멘토스쿨 과정</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-red-500 font-bold">·</span>
-                  <span>콘텐츠 융합을 위한 풀스택 개발 과정</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-red-500 font-bold">·</span>
-                  <span>[신세계아이엔씨] 개발 및 클라우드 강의</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-red-500 font-bold">·</span>
-                  <span>[IITP 혁신성장 인재 양성사업 ] 프로그램 개발/클라우드 강의</span>
-                </li>
-              </ul>
             </div>
 
             {/* 기업 강의 */}
@@ -149,10 +160,16 @@ export const InstructorSection: React.FC = () => {
               </div>
               <div className="space-y-2 text-zinc-300 text-sm">
                 <p className="leading-relaxed">
-                  · 신세계I&C, 인천도시공사, HP등, KB데이터시스템, 신한 데이터시스템
+                  · [KaKao] Kakao 클라우드 엔지니어링 과정
+                </p>
+                <p className="leading-relaxed">
+                  · [신세계아이엔씨] 클라우드 강의
+                </p>
+                <p className="leading-relaxed">
+                  · [CJ올리브네트웍스] 클라우드 강의
                 </p>
                 <p className="text-zinc-400 text-xs">
-                  · 이외 다수 클라우드, 프로그램 개발 강의
+                  · aws, 컨테이너, 쿠버네티스 강의
                 </p>
               </div>
             </div>
@@ -165,36 +182,44 @@ export const InstructorSection: React.FC = () => {
               </div>
               <div className="space-y-2 text-zinc-300 text-sm">
                 <p className="leading-relaxed">
-                  · 경희대, 계명대, 전남대, 경기대, 아주대 등
+                  · 강원대, 계명대, 전남대, 경기대, 아주대, 성균관대 등
                 </p>
                 <p className="text-zinc-400 text-xs">
-                  · 풀스택 개발 및 클라우드 강의
+                  · 클라우드 강의
                 </p>
               </div>
             </div>
 
-            {/* 연구 개발 */}
-            <div className="bg-zinc-900/60 p-6 rounded-2xl border border-zinc-800/80 md:col-span-2">
+            {/* 강의 경력 */}
+            <div className="bg-zinc-900/60 p-6 rounded-2xl border border-zinc-800/80">
               <div className="flex items-center gap-2 mb-4 text-white">
-                <FlaskConical size={20} className="text-red-500" />
-                <h4 className="text-lg font-bold">연구 개발</h4>
+                <Award size={20} className="text-red-500" />
+                <h4 className="text-lg font-bold">강의 경력</h4>
               </div>
-              <ul className="text-zinc-300 text-sm space-y-2 grid md:grid-cols-2 gap-x-6 gap-y-2">
+              <ul className="text-zinc-300 text-sm space-y-1.5">
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 font-bold">·</span>
-                  <span>고려대학교 교육학과 대상 IOS기반 SNS기능사용 산학협력 연구 ((주)한빛ENI 소속 참여연구원)</span>
+                  <span>[IITP 혁신성장 인재 양성사업] 클라우드 강의</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 font-bold">·</span>
-                  <span>KT Econvation Smart School 'Android 및 Hybrid 개발 과정’설계 참여</span>
+                  <span>[한국폴리텍대학] 하이테크 프로젝트 진행</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 font-bold">·</span>
-                  <span>정보통신산업진흥원 SW융합역량강화사업 스마트워크솔루션 POI기반 프로토타입 연구개발</span>
+                  <span>K-Software Empowerment BootCamp(KSEB)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 font-bold">·</span>
-                  <span>IT 발달에 따른 하이브리드 패러다임 변화와 발전방향(연구소 포럼 참여)</span>
+                  <span>AWS 클라우드엔지니어링</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-red-500 font-bold">·</span>
+                  <span>SK텔레콤, 신한 등 기업 재직자 강의</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-red-500 font-bold">·</span>
+                  <span className="text-zinc-400 text-xs">이외 다수 클라우드, 보안 관련 강의</span>
                 </li>
               </ul>
             </div>
