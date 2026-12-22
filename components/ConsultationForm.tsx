@@ -124,7 +124,7 @@ export const ConsultationForm: React.FC = () => {
               <div className="bg-zinc-50 rounded-2xl p-4 md:p-5 border border-zinc-200 mb-6 space-y-3 relative z-10">
                 <div className="flex items-center gap-2.5 text-zinc-800 text-sm font-bold">
                   <CheckCircle2 size={18} className="text-red-600 shrink-0" />
-                  <span>100% 온라인 실시간 강의 &amp; 현직자 1:1 멘토링</span>
+                  <span>100% 온라인 실시간 강의 &amp; 현직자 그룹 멘토링</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-zinc-800 text-sm font-bold">
                   <CheckCircle2 size={18} className="text-red-600 shrink-0" />

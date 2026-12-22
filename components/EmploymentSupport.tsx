@@ -55,7 +55,7 @@ export const EmploymentSupport: React.FC = () => {
     {
       id: 2,
       title: "TECH UP 해커톤",
-      desc: "훈련생들이 모여 아이디어를 구체화하고 팀워크로 완성하며 실전 같은 프로젝트 경험을 쌓는 대규모 해커톤입니다.",
+      desc: "훈련생들이 모여 아이디어를 구체화하고 팀워크로 완성하며 실전 같은 프로젝트 경험을 쌓는 해커톤입니다.",
       icon: Trophy,
       color: "text-yellow-500",
       bgHover: "group-hover:bg-yellow-500/10",
